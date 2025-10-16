@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# Manajemen-Data-Mahasiswa-PAW
+Aplikasi CRUD React.js dengan IndexedDB untuk penyimpanan lokal. Dilengkapi fitur Tambah, Edit, Hapus, Cari, Pagination, serta Ekspor CSV &amp; PDF. Desain Neon Cyberpunk UI dengan Dark Mode dan animasi Framer Motion. Responsif untuk desktop &amp; mobile, lengkap dengan tombol swipe/pagination mobile.
+>>>>>>> 7a0f59f5099c2c77a7e04114907033b6fe83f175
